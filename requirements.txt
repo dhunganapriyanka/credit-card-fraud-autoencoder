@@ -1,0 +1,14 @@
+# Manifest file: direct dependencies needed to run fraud_detection_autoencoder.py
+#
+# Install with:
+#   pip install -r requirements.txt
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# (torch is installed separately from the CPU-only wheel index so it stays a small download)
+
+pyod==3.6.4
+pandas==3.0.5
+numpy==2.4.6
+scikit-learn==1.9.0
+matplotlib==3.11.1
+tqdm==4.70.0
+torch==2.13.0

@@ -1,0 +1,14 @@
+# Dataset is too large for GitHub and contains no code - keep it local only
+data/
+creditcard.csv
+
+# Virtual environment
+venv/
+.venv/
+
+# Generated output
+results/
+
+# Python cache
+__pycache__/
+*.pyc
